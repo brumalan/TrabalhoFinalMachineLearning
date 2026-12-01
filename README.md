@@ -25,7 +25,7 @@ O notebook `house_prices_trabalho_final.ipynb` foi feito no Google Colab.
 O notebook roda do início ao fim e gera:
 
 - `submissao_ridge.csv`, `submissao_gbr.csv` e `submissao_nn.csv`, os arquivos de submissão de cada técnica;
-- `fig_distribuicao_preco.png`, `fig_area_preco.png`, `fig_curva_perda_nn.png`, `fig_comparacao.png` e `fig_previsto_real_residuos.png`, as figuras usadas no relatório.
+- `fig_distribuicao_preco.png`, `fig_area_preco.png`, `fig_curva_perda_nn.png`, `fig_comparacao.png`, `fig_previsto_real_residuos.png` e `fig_importancia_gbr.png`, as figuras usadas no relatório.
 
 Tempo aproximado de execução em CPU: 7 minutos. A busca de hiperparâmetros do Gradient Boosting leva cerca de 3 minutos e a rede neural cerca de 2 minutos.
 
@@ -42,6 +42,7 @@ Para rodar fora do Colab, instale as dependências com `pip install -r requireme
 | 6 | Tentativa 2: Gradient Boosting, com GridSearchCV de 5 folds e submissão |
 | 7 | Tentativa 3: rede neural MLP em Keras, com 3 configurações, parada antecipada, curvas de perda e submissão |
 | 8 | Comparação final (tabela e gráfico), previsto × real, resíduos e versões das bibliotecas |
+| 9 | Desvio-padrão na validação cruzada, importância dos atributos (Gradient Boosting), maiores coeficientes (Ridge) e tempo de treino |
 
 ## Resultados
 
